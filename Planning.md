@@ -1,8 +1,8 @@
-# Tables
+# DB
 ## Survey:
 * team
 * id
-* responseURL • active?
+* active?
 * endTime
 ## Question:
 * id
@@ -13,3 +13,13 @@ surveyId
 * questionId
 * answer (int)
 * userId (generated UUID stored in the browser to prevent duplicate responses)
+
+# API
+## GET
+### Survey
+* questions
+* surveyId
+* team
+### Question
+* text
+* answers
