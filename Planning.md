@@ -15,7 +15,7 @@ Engineering teams at Puppet
 ## Question:
 * id
 * text
-surveyId
+* surveyId
 ## Response:
 * surveyId
 * questionId
