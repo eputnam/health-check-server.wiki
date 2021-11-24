@@ -19,12 +19,18 @@ Details about the REST API for the server.
 ## Endpoints
 * /surveys
   * POST
-  * GET
+    * for creating a new survey, should return a URL to the new survey
 * /surveys/:id
   * PATCH
+    * for setting the survey to non-active when it's completed
   * GET
+    * for getting an individual survey for the result page
 * /surveys/:id/response
   * POST
+    * for submitting a response
+* /teams
+  * GET
+    * for getting the list of teams, just a proxy for github
 
 ## GET
 ### Survey
