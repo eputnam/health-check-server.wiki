@@ -1,3 +1,11 @@
+# General
+## What is the purpose of this app?
+Team Health Check (that I named just now) is an app where teams can go, during their retrospectives, to provide feedback on a set of questions that are meant to measure the team's health.
+## What is the target audience?
+Engineering teams at Puppet
+## 
+
+
 # DB
 ## Survey:
 * team
